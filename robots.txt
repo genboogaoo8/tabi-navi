@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kokunai-tabi-navi.vercel.app/sitemap.xml
